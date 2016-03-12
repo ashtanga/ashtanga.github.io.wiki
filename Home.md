@@ -1,20 +1,23 @@
 Welcome to the ashtanga.github.io wiki!
 
-#### Suryanamascara
+## Sun
 
-###### 1. Suryanamascara `A` (9)
+##### 1. SURYANAMASCARA `A` (9)
 
-||||Samasthitih<sup>[audio](http://www.tilakpyle.com/sanskrit_audio/mp3ss483d.swf)</sup>||
+||||SAMASTHITIH|||
+|:--|:--|:--|:--|:--|:--|:--:|
+|1|EKAM|IN|**URDHVA VRKSASANA**|||
+|2|DVE|ES|**UTKATASANA** A|stretched pose|[audio](http://www.tilakpyle.com/sanskrit_audio/mp3ss542d.swf)|
+
+##### 2. SURYANAMASCARA `B` (17)
+
+## Primary Asanas
+
+##### 1. PADANGUSTHASTHASANA (3)
+
+||||Samasthitih|||
 |:--|:--|:--|:--|:--|:--:|
-|1|EKAM|IN|Urdhva Vrksasana||
-|2|DVE|ES|**Utkatasana `A`<sup>[audio](http://www.tilakpyle.com/sanskrit_audio/mp3ss542d.swf)</sup>**|stretched pose|
-
-###### 1. Suryanamascara `B` (17)
-
-#### Primary Asanas
-
-||||Samasthitih|standing upright|[audio](http://www.tilakpyle.com/sanskrit_audio/mp3ss483d.swf)|
-|:--|:--|:--|:--|:--|:--:|
-|1|EKAM|IN|Urdhva Vrksasana||[]|
-
-###### 1. Padangusthasthasana (3)
+|1|EKAM|IN||hold food toes, head up||
+|2|DVE|ES|**PADANGUSTHASTHASANA** (5)|hold the big toe posture|[audio](http://www.tilakpyle.com/sanskrit_audio/mp3ss415d.swf)|
+|3|TRINI|IN||head up, exale|[audio](http://www.tilakpyle.com/sanskrit_audio/mp3ss415d.swf)|
+||||**SAMASTHITIH**|standing upright|[audio](http://www.tilakpyle.com/sanskrit_audio/mp3ss483d.swf)|
