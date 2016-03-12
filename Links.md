@@ -1,0 +1,4 @@
+- http://www.tilakpyle.com/sanskrit_asanas_u.htm
+  - view-source:http://www.tilakpyle.com/sanskrit_asanas_s.htm
+- http://www.ashtangayoga.info/practice/surya-namaskara-a-sun-salutation/item/uttanasana-a/
+- https://www.byronyoga.com/sanskrit-pronunciation-level-1/
