@@ -1,20 +1,20 @@
 Welcome to the ashtanga.github.io wiki!
 
-#### Suryānamascara
+#### Suryanamascara
 
-###### 1. Suryānamascara `A` (9)
+###### 1. Suryanamascara `A` (9)
 
-||||Samasthitiḥ<sup>[audio](http://www.tilakpyle.com/sanskrit_audio/mp3ss483d.swf)</sup>||
+||||Samasthitih<sup>[audio](http://www.tilakpyle.com/sanskrit_audio/mp3ss483d.swf)</sup>||
 |:--|:--|:--|:--|:--|:--:|
-|1|EKAM|IN|Ūrdhva Vr̥kṣāsana||
-|2|DVE|ES|**Utkaṭāsana `A`<sup>[audio](http://www.tilakpyle.com/sanskrit_audio/mp3ss542d.swf)</sup>**|stretched pose|
+|1|EKAM|IN|Urdhva Vrksasana||
+|2|DVE|ES|**Utkatasana `A`<sup>[audio](http://www.tilakpyle.com/sanskrit_audio/mp3ss542d.swf)</sup>**|stretched pose|
 
-###### 1. Suryānamascara `B` (17)
+###### 1. Suryanamascara `B` (17)
 
-#### Primary Āsanas
+#### Primary Asanas
 
-||||Samasthitiḥ|standing upright|[audio](http://www.tilakpyle.com/sanskrit_audio/mp3ss483d.swf)|
+||||Samasthitih|standing upright|[audio](http://www.tilakpyle.com/sanskrit_audio/mp3ss483d.swf)|
 |:--|:--|:--|:--|:--|:--:|
-|1|EKAM|IN|Ūrdhva Vr̥kṣāsana||[]|
+|1|EKAM|IN|Urdhva Vrksasana||[]|
 
-###### 1. Pādāngusthāșṭhāsana (3)
+###### 1. Padangusthasthasana (3)
