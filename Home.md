@@ -68,12 +68,15 @@ Pada Hastasana:
 Utthita Trikonasana:
   traduction: Extended triangle pose
   dristi: Hastagrai
+  parts: [A, B]
 Utthita Parsvakonasana
   traduction: Extended side angle pose
   dristi: Hastagrai
+  parts: [A, B]
 Prasarita Padottanasana:
   traduction: Wide stance forward bend pose
   dristi: Nasagrai
+  parts: [A, B, C, D]
 Parsvottanasana:
   traduction: Intense side stretch
   dristi: Nasagrai
@@ -84,5 +87,33 @@ Parsvottanasana:
 ```yml
 Utthita Hasta Padangusthasana:
   traduction: Stretched hands on big toe posture
+  dristi: [Padhayoragrai, Parsva, Padhayoragrai]
+  parts: [A, B, C]
+Ardha Baddha Padmottanasana:
+  traduction: Half bound Lotus stretch
+  dristi: Nasagrai
+Utkatasana:
+  traduction: Wild posture
+  dristi: Urdhva
+Virabhadrasana:
+  traduction: Hero posture
+  dristi: [Urdhva, Hastagrai]
+  parts: [A, B]
+Paschimattanasana:
+  traduction: Intense stretch of back pose
   dristi: Padhayoragrai
+  parts: [A, B, C, D]
+Purvattanasana:
+  traduction: Intense stretch of front pose
+  dristi: Nasagrai
+Ardha Baddha Padma Paschimattanasana:
+  traduction: Half bound Lotus stretch of back pose
+  dristi: Padhayoragrai
+Triang Mukhaekapada Paschimattanasana:
+  traduction: Horizontal face to foot stretch of back pose
+  dristi: Padhayoragrai
+Janu Sirsasana:
+  traduction: Knee head posture
+  dristi: Padhayoragrai
+  parts: [A, B, C]
 ```
