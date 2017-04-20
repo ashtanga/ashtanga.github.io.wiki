@@ -69,7 +69,7 @@ Utthita Trikonasana:
   traduction: Extended triangle pose
   dristi: Hastagrai
   parts: [A, B]
-Utthita Parsvakonasana
+Utthita Parsvakonasana:
   traduction: Extended side angle pose
   dristi: Hastagrai
   parts: [A, B]
