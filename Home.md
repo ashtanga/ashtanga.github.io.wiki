@@ -188,3 +188,47 @@ Welcome to the ashtanga.github.io wiki!
   traduction: Upward directed bow posture
   dristi: Nasagrai
 ```
+
+# Finishing sequence
+
+```yml
+-
+  name: Salamba Sarvangasana
+  traduction: All limbs supported pose
+  dristi: Nasagrai
+  breaths: 25
+-
+  name: Halasana
+  traduction: Plough pose
+  dristi: Nasagrai
+  breaths: 25
+-
+  name: Karnapidasana
+  traduction: Ear pressure pose
+  dristi: Nasagrai
+  breaths: 10
+-
+  name: Urdhva Padmasana
+  traduction: Upward lotus pose
+  dristi: Nasagrai
+  breaths: 10
+-
+  name: Pindasana
+  traduction: Embryo pose
+  dristi: Nasagrai
+  breaths: 10
+-
+  name: Mathsyasana
+  traduction: Fish pose
+  dristi: Broomadhya
+  breaths: 10
+-
+  name: Uttana Padasana
+  traduction: Intense leg pose
+  dristi: Nasagrai
+  breaths: 10
+-
+  name: Sirsasana
+  traduction: Head pose
+  dristi: Nasagrai
+```
