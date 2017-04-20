@@ -59,25 +59,31 @@ Welcome to the ashtanga.github.io wiki!
 # Basic sequence
 
 ```yml
-Padangusthasana:
+-
+  name: Padangusthasana
   traduction: Hands on big toe posture
   dristi: Nasagrai
-Pada Hastasana:
+-
+  name: Pada Hastasana
   traduction: Hands on feet posture
   dristi: Nasagrai
-Utthita Trikonasana:
+-
+  name: Utthita Trikonasana
   traduction: Extended triangle pose
   dristi: Hastagrai
   parts: [A, B]
-Utthita Parsvakonasana:
+-
+  name: Utthita Parsvakonasana
   traduction: Extended side angle pose
   dristi: Hastagrai
   parts: [A, B]
-Prasarita Padottanasana:
+-
+  name: Prasarita Padottanasana
   traduction: Wide stance forward bend pose
   dristi: Nasagrai
   parts: [A, B, C, D]
-Parsvottanasana:
+-
+  name: Parsvottanasana
   traduction: Intense side stretch
   dristi: Nasagrai
 ```
@@ -85,72 +91,90 @@ Parsvottanasana:
 # Primary serie
 
 ```yml
-Utthita Hasta Padangusthasana:
+-
+  name: Utthita Hasta Padangusthasana
   traduction: Stretched hands on big toe posture
   dristi: [Padhayoragrai, Parsva, Padhayoragrai]
   parts: [A, B, C]
-Ardha Baddha Padmottanasana:
+-
+  name: Ardha Baddha Padmottanasana
   traduction: Half bound Lotus stretch
   dristi: Nasagrai
-Utkatasana:
+-
+  name: Utkatasana
   traduction: Wild posture
   dristi: Urdhva
-Virabhadrasana:
+-
+  name: Virabhadrasana
   traduction: Hero posture
   dristi: [Urdhva, Hastagrai]
   parts: [A, B]
-Paschimattanasana:
+-
+  name: Paschimattanasana
   traduction: Intense stretch of back pose
   dristi: Padhayoragrai
   parts: [A, B, C, D]
-Purvattanasana:
+-
+  name: Purvattanasana
   traduction: Intense stretch of front pose
   dristi: Nasagrai
-Ardha Baddha Padma Paschimattanasana:
+-
+  name: Ardha Baddha Padma Paschimattanasana
   traduction: Half bound Lotus stretch of back pose
   dristi: Padhayoragrai
-Triang Mukhaekapada Paschimattanasana:
+-
+  name: Triang Mukhaekapada Paschimattanasana
   traduction: Horizontal face to foot stretch of back pose
   dristi: Padhayoragrai
   note: Hold right wrist
-Janu Sirsasana:
+-
+  name: Janu Sirsasana
   traduction: Knee head posture
   dristi: Padhayoragrai
   parts: [A, B, C]
   note: Hold right wrist
-Marichyasana:
+-
+  name: Marichyasana
   traduction: Marichya posture
   dristi: [Padhayoragrai, Nasagrai, Parsva, Parsva]
   parts: [A, B, C, D]
   note: [Bend right knee hold left wrist, Bend right knee hold right wrist]
-Navasana:
+-
+  name: Navasana
   traduction: Boat pose
   dristi: Padhayoragrai
   note: Five times, Nasagrai when up
-Bhujapidasana:
+-
+  name: Bhujapidasana
   traduction: Arm pressure posture
   dristi: Nasagrai
-Kurmasana:
+-
+  name: Kurmasana
   traduction: Turtle posture
   dristi: Broomadhya
-Supta Kurmasana:
+-
+  name: Supta Kurmasana
   traduction: Sleeping turtle posture
   dristi: Broomadhya
   note: Hold left wrist
-Garbha Pindasana:
+-
+  name: Garbha Pindasana
   traduction: Embryo in womb posture
   dristi: Nasagrai
   parts: [A, B]
   note: First right arm, rotate 9 times
-Kukkutasana:
+-
+  name: Kukkutasana
   traduction: Rooster posture
   dristi: Nasagrai
-Baddha Konasana:
+-
+  name: Baddha Konasana
   traduction: Bound angle pose
   dristi: Nasagrai
   parts: [A, B, C]
   note: Forward, feet, straight
-Upavistha Konasana:
+-
+  name: Upavistha Konasana
   traduction: Seated angle posture
   dristi: [Broomadhya, Urdhva]
   parts: [A, B]
@@ -159,7 +183,8 @@ Upavistha Konasana:
 # Bridge
 
 ```yml
-Urdhva Dhanurasana:
+-
+  name: Urdhva Dhanurasana
   traduction: Upward directed bow posture
   dristi: Nasagrai
 ```
