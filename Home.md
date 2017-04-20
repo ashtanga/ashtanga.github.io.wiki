@@ -5,7 +5,7 @@ Welcome to the ashtanga.github.io wiki!
 ##### 1. SURYANAMASCARA `A` (9)
 
 ||||SAMASTHITIH|||
-|:--|:--|:--|:--|:--|:--|:--:|
+|:--|:--|:--|:--|:--|:--|
 |1|EKAM|IN|**URDHVA VRKSASANA**|||
 |2|DVE|ES|**UTKATASANA** A|stretched pose|[audio](http://www.tilakpyle.com/sanskrit_audio/mp3ss542d.swf)|
 
@@ -55,3 +55,34 @@ Welcome to the ashtanga.github.io wiki!
 > **Pranamami Patanjalim** - I salute/bow to Patanjali.
 
 - I surrender to the practice the gift of yoga knowledge.
+
+# Basic sequence
+
+```yml
+Pandangusthasana:
+  traduction: Hands on big toe posture
+  dristi: Nasagrai
+Pada Hastasana:
+  traduction: Hands on feet posture
+  dristi: Nasagrai
+Utthita Trikonasana:
+  traduction: Extended triangle pose
+  dristi: Hastagrai
+Utthita Parsvakonasana
+  traduction: Extended side angle pose
+  dristi: Hastagrai
+Prasarita Padottanasana:
+  traduction: Wide stance forward bend pose
+  dristi: Nasagrai
+Parsvottanasana:
+  traduction: Intense side stretch
+  dristi: Nasagrai
+```
+
+# Primary serie
+
+```yml
+Utthita Hasta Padangusthasana:
+  traduction: Stretched hands on big toe posture
+  dristi: Padhayoragrai
+```
