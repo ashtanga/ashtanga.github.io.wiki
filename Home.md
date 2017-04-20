@@ -59,7 +59,7 @@ Welcome to the ashtanga.github.io wiki!
 # Basic sequence
 
 ```yml
-Pandangusthasana:
+Padangusthasana:
   traduction: Hands on big toe posture
   dristi: Nasagrai
 Pada Hastasana:
