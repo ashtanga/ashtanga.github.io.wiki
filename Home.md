@@ -112,8 +112,54 @@ Ardha Baddha Padma Paschimattanasana:
 Triang Mukhaekapada Paschimattanasana:
   traduction: Horizontal face to foot stretch of back pose
   dristi: Padhayoragrai
+  note: Hold right wrist
 Janu Sirsasana:
   traduction: Knee head posture
   dristi: Padhayoragrai
   parts: [A, B, C]
+  note: Hold right wrist
+Marichyasana:
+  traduction: Marichya posture
+  dristi: [Padhayoragrai, Nasagrai, Parsva, Parsva]
+  parts: [A, B, C, D]
+  note: [Bend right knee hold left wrist, Bend right knee hold right wrist]
+Navasana:
+  traduction: Boat pose
+  dristi: Padhayoragrai
+  note: Five times, Nasagrai when up
+Bhujapidasana:
+  traduction: Arm pressure posture
+  dristi: Nasagrai
+Kurmasana:
+  traduction: Turtle posture
+  dristi: Broomadhya
+Supta Kurmasana:
+  traduction: Sleeping turtle posture
+  dristi: Broomadhya
+  note: Hold left wrist
+Garbha Pindasana:
+  traduction: Embryo in womb posture
+  dristi: Nasagrai
+  parts: [A, B]
+  note: First right arm, rotate 9 times
+Kukkutasana:
+  traduction: Rooster posture
+  dristi: Nasagrai
+Baddha Konasana:
+  traduction: Bound angle pose
+  dristi: Nasagrai
+  parts: [A, B, C]
+  note: Forward, feet, straight
+Upavistha Konasana:
+  traduction: Seated angle posture
+  dristi: [Broomadhya, Urdhva]
+  parts: [A, B]
+```
+
+# Bridge
+
+```yml
+Urdhva Dhanurasana:
+  traduction: Upward directed bow posture
+  dristi: Nasagrai
 ```
