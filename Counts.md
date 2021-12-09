@@ -38,3 +38,48 @@ Primary total 54x5BR
 |urdhva|1
 |setu|1
 |urdhva|1
+
+Secondary
+
+|pos|sides
+|:--|:--
+|pasa|1
+|krounca|2
+|salabha A|1
+|B|1
+|bheka|1
+|dhanu|1
+|parsva|3
+|ustra|1
+|laghu|2
+|kapota A|1
+|B|1
+|supta|2
+|baka A|1
+|B|1
+|bharad|2
+|ardha|2
+|ekapada|2
+|dvi pada A|1
+|B|1
+|yoga|1
+|titti A|1
+|B|1
+|C|1
+|pinca|1
+|karanda|1
+|mayura|1
+|nakra|1
+|vataya|2
+|parigha|2
+|gomuka A|2
+|B|2
+|supta|2
+|mukta A|1
+|B|1
+|C|1
+|baddha A|1
+|B|1
+|C|1
+|D|1
+|urdhva|1
