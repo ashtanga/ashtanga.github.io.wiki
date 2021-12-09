@@ -39,7 +39,7 @@ Primary total 54x5BR
 |setu|1
 |urdhva|1
 
-Secondary
+Secondary 53x5BR
 
 |pos|sides
 |:--|:--
